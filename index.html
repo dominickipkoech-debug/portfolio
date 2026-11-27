@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dominick Kipkoech — Web Developer Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #1f2937;
+      line-height: 1.5;
+    }
+
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 2.25rem;
+    }
+    header p {
+      margin: 0 auto 1.5rem;
+      max-width: 640px;
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.3rem;
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    main {
+      max-width: 960px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      margin-top: 0;
+      color: #111827;
+    }
+
+    .about-card,
+    .project-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 1.25rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1rem;
+    }
+    .project-card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.1rem;
+    }
+    .project-card p {
+      margin: 0 0 1rem;
+      color: #4b5563;
+      font-size: 0.95rem;
+    }
+    .project-card a {
+      color: #2563eb;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .project-card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: #4b5563;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dominick Kipkoech</h1>
+    <p>Front-end learner building responsive web pages, forms, and digital cards with HTML and CSS.</p>
+    <a class="btn" href="https://github.com/dominickipkoech-debug" target="_blank" rel="noopener noreferrer">
+      View GitHub Profile
+    </a>
+  </header>
+
+  <main>
+    <section>
+      <h2>About Me</h2>
+      <div class="about-card">
+        <p style="margin: 0;">
+          Hi, I am Dominick Kipkoech based in Kenya. I practice building clean web interfaces, structured forms, and branded landing pages while publishing my work on GitHub.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="project-card">
+          <h3>Simba Cement Website</h3>
+          <p>Landing page showcasing cement grades and building solutions with visual cards.</p>
+          <a href="https://github.com/dominickipkoech-debug/simba-cement-website" target="_blank" rel="noopener noreferrer">
+            Open Repository
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>HTML Registration Form</h3>
+          <p>Structured web form built with HTML inputs and styling for user sign-ups.</p>
+          <a href="https://github.com/dominickipkoech-debug/html-registration-form" target="_blank" rel="noopener noreferrer">
+            Open Repository
+          </a>
+        </article>
+
+        <article class="project-card">
+          <h3>Digital Business Card</h3>
+          <p>Compact profile card layout designed to share contact details and links cleanly.</p>
+          <a href="https://github.com/dominickipkoech-debug/digital-business-card" target="_blank" rel="noopener noreferrer">
+            Open Repository
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Dominick Kipkoech Portfolio &bull; Built with HTML &amp; CSS
+  </footer>
+</body>
+</html>
